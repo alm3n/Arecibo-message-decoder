@@ -1,1 +1,1 @@
-# Arecibo-message
+# Arecibo message decoder
