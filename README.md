@@ -1,4 +1,4 @@
-# Arecibo Message Decoder
+# Arecibo Message Transmission Decoder
 
 A lightweight tool that decodes the famous 1974 interstellar radio transmission from raw binary (`1,679 bits`) into visual ASCII art, audio file (.wav), and image format. 
 
